@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6ef">
+  <title>Рядом — репетиторы по математике, химии и биологии</title>
+  <meta name="description" content="Подберём проверенного репетитора по математике, химии или биологии. Бесплатный подбор и пробный урок, подготовка к ОГЭ, ЕГЭ и помощь со школьной программой.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Рядом — найдём репетитора, который подойдёт вашему ребёнку">
+  <meta property="og:description" content="Математика, химия и биология онлайн. Бесплатный подбор и пробный урок. Не подошёл репетитор — заменим без вопросов.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true">
+    <symbol id="i-brand" viewBox="0 0 32 32"><path d="M16 10c-3.8-4-8.2-3.9-11-2.4v15c3.7-1.7 7.5-1 11 2.4 3.5-3.4 7.3-4.1 11-2.4v-15C24.2 6.1 19.8 6 16 10zm0 0v15"/><path d="m20 13 2 2 3-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s7-3.5 7-9V5l-7-3-7 3v8c0 5.5 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15l-4-4m5 12H5l4 4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15l4-4 3 2 5-6m-4 0h4v4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 16a2 2 0 0 1-2 2H9l-5 3V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2zM8 9h8m-8 4h5"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="m3 11 18-7-4 16-5-5-3 3-1-5 9-6-7 7m-2-1-5-2Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Рядом — на главную">
+        <span class="brand-mark" aria-hidden="true"><svg class="icon" viewBox="0 0 32 32"><use href="#i-brand"/></svg></span>
+        <span>Рядом<span class="brand-caption">СЕРВИС ПОДБОРА РЕПЕТИТОРОВ</span></span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#how">Как это работает</a><a href="#pricing">Стоимость</a><a href="#faq">FAQ</a>
+      </nav>
+      <a class="button button-outline header-cta" href="#application">Оставить заявку <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> ОНЛАЙН-ЗАНЯТИЯ ДЛЯ ШКОЛЬНИКОВ</p>
+        <h1 id="hero-title">Подберём репетитора <span class="hero-accent">по <span id="hero-subject">математике</span></span>, который реально подойдёт вашему ребёнку</h1>
+        <div class="subjects" role="group" aria-label="Выберите предмет">
+          <button class="subject" type="button" data-subject="Математика" data-title="математике" aria-pressed="true">Математика</button>
+          <button class="subject" type="button" data-subject="Химия" data-title="химии" aria-pressed="false">Химия</button>
+          <button class="subject" type="button" data-subject="Биология" data-title="биологии" aria-pressed="false">Биология</button>
+        </div>
+        <p class="hero-description">Бесплатный подбор и пробный урок. Не подошёл репетитор — заменим без вопросов.</p>
+        <a class="button" href="#application">Оставить заявку <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <figure class="hero-art">
+        <img src="lesson.svg" width="620" height="600" alt="Школьница занимается с репетитором за ноутбуком">
+        <figcaption><span class="art-dot"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span> Учиться спокойнее, когда рядом свой человек.</figcaption>
+      </figure>
+    </section>
+
+    <section class="how section-tint" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow"><span class="section-no">01</span> ПЕРВЫЙ ШАГ</p><h2 id="how-title">Как это работает</h2></div>
+        <ol class="grid steps">
+          <li class="card step"><span class="step-number">01</span><h3>Оставляете заявку</h3><p>Расскажите, в каком классе ребёнок, какой предмет нужен и чего хочется достичь.</p></li>
+          <li class="card step"><span class="step-number">02</span><h3>Мы подбираем репетитора</h3><p>Подбираем преподавателя под вашу задачу. Проверяем, как он решает задачи и объясняет материал.</p></li>
+          <li class="card step"><span class="step-number">03</span><h3>Пробуете и решаете</h3><p>Проводим бесплатный пробный урок. Если ребёнку комфортно с преподавателем, продолжаете заниматься.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap section" id="benefits" aria-labelledby="benefits-title">
+      <div class="section-heading"><p class="eyebrow"><span class="section-no">02</span> ЗАБОТА О СЕМЬЕ</p><h2 id="benefits-title">Почему с нами спокойно</h2></div>
+      <div class="grid benefits">
+        <article class="card benefit"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Проверяем каждого</h3><p>Репетитор решает задачи и объясняет тему на пробном фрагменте урока.</p></article>
+        <article class="card benefit"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-swap"/></svg></span><h3>Без вопросов заменим</h3><p>Если не совпали по темпу или стилю, подберём другого преподавателя.</p></article>
+        <article class="card benefit"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span><h3>Показываем прогресс</h3><p>В отчётах видно, что ребёнок уже освоил и над чем ещё работает.</p></article>
+        <article class="card benefit"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Один координатор</h3><p>Расписание, вопросы и оплата — всё в одном диалоге.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap goals" aria-labelledby="goals-title">
+      <div class="goals-inner">
+        <p class="eyebrow"><span class="section-no">03</span> ЦЕЛИ ЗАНЯТИЙ</p>
+        <h2 id="goals-title">К чему готовимся</h2>
+        <ul class="chips" aria-label="Направления подготовки"><li>ОГЭ</li><li>ЕГЭ</li><li>Школьная программа</li><li>Олимпиады</li></ul>
+        <svg class="icon goals-spark" aria-hidden="true"><use href="#i-spark"/></svg>
+      </div>
+    </section>
+
+    <section class="wrap section" id="pricing" aria-labelledby="pricing-title">
+      <div class="section-heading"><p class="eyebrow"><span class="section-no">04</span> ПРОЗРАЧНАЯ ОПЛАТА</p><h2 id="pricing-title">Стоимость занятий</h2><p>Подбор и пробный урок — бесплатно. Дальше вы платите только за занятия, без скрытых платежей.</p></div>
+      <div class="grid prices">
+        <article class="card price price-featured"><span class="price-label">РАЗОВОЕ ЗАНЯТИЕ</span><h3>1 урок</h3><p class="price-value" id="price-single">2&nbsp;290 ₽</p><p>Если удобнее платить за каждый урок отдельно.</p></article>
+        <article class="card price"><span class="price-label">ПАКЕТ ЗАНЯТИЙ</span><h3>4 урока</h3><p class="price-value" id="price-four">8&nbsp;760 ₽</p><p>2&nbsp;190 ₽ за урок · экономия 400 ₽</p></article>
+        <article class="card price"><span class="price-label">ПАКЕТ ЗАНЯТИЙ</span><h3>8 уроков</h3><p class="price-value" id="price-eight">16&nbsp;720 ₽</p><p>2&nbsp;090 ₽ за урок · экономия 1&nbsp;600 ₽</p></article>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="faq" aria-labelledby="faq-title">
+      <div class="wrap split">
+        <div class="section-heading faq-intro"><p class="eyebrow"><span class="section-no">05</span> ВАЖНО ЗНАТЬ</p><h2 id="faq-title">Частые вопросы</h2><p>Если не нашли ответа, напишите координатору — поможем разобраться.</p><a class="button" href="#application">Оставить заявку <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        <div class="faq-list">
+          <details name="faq"><summary>Как проходят занятия?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Онлайн в Zoom. Координатор поможет договориться о времени и пришлёт ссылку на урок.</p></details>
+          <details name="faq"><summary>Что, если репетитор не подойдёт?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Скажите об этом координатору — мы подберём другого репетитора без вопросов.</p></details>
+          <details name="faq"><summary>Как оплачивать занятия?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Оплата через координатора. Можно оплачивать уроки по одному или выбрать пакет на 4 или 8 занятий.</p></details>
+          <details name="faq"><summary>Как быстро вы подберёте репетитора?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Срок зависит от предмета, цели и расписания ребёнка. Координатор сориентирует вас после заявки.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section application" id="application" aria-labelledby="application-title">
+      <div class="wrap split">
+        <div class="section-heading application-intro">
+          <p class="eyebrow"><span class="section-no">06</span> ДАВАЙТЕ ПОЗНАКОМИМСЯ</p>
+          <h2 id="application-title">Оставить заявку</h2>
+          <p>Расскажите немного о ребёнке. Координатор свяжется с вами, уточнит детали и поможет с подбором.</p>
+          <a class="button button-outline telegram-link" href="https://t.me/esg1000"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> Написать в Telegram</a>
+        </div>
+
+        <div class="form-panel">
+          <noscript><p>Чтобы отправить заявку, включите JavaScript в браузере.</p></noscript>
+          <form id="application-form" method="post" novalidate>
+            <div class="form-grid">
+              <div class="field"><label for="parent">Имя родителя</label><input id="parent" name="parent" placeholder="Например, Анна" autocomplete="given-name" maxlength="80" required aria-describedby="parent-error"><span class="field-error" id="parent-error"></span></div>
+              <div class="field"><label for="contact">Телефон или Telegram</label><input id="contact" name="contact" placeholder="+7 … или @имя" maxlength="80" required aria-describedby="contact-error"><span class="field-error" id="contact-error"></span></div>
+              <div class="field"><label for="grade">Класс ребёнка</label><select id="grade" name="grade" required aria-describedby="grade-error"><option value="">Выберите класс</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select><span class="field-error" id="grade-error"></span></div>
+              <div class="field"><label for="subject">Предмет</label><select id="subject" name="subject" required aria-describedby="subject-error"><option value="">Выберите предмет</option><option>Математика</option><option>Химия</option><option>Биология</option></select><span class="field-error" id="subject-error"></span></div>
+              <div class="field full"><label for="goal">Цель занятий</label><select id="goal" name="goal" required aria-describedby="goal-error"><option value="">Выберите цель</option><option>ОГЭ</option><option>ЕГЭ</option><option>Школьная программа</option><option>Олимпиады</option><option>Другое</option></select><span class="field-error" id="goal-error"></span></div>
+              <div class="field full"><label for="comment">Комментарий <span class="optional">· необязательно</span></label><textarea id="comment" name="comment" rows="3" maxlength="1200" placeholder="Например, какие темы даются сложнее" aria-describedby="comment-hint"></textarea><small class="optional" id="comment-hint">Не указывайте имя ребёнка, школу, адрес или медицинские сведения.</small></div>
+            </div>
+            <div class="consent-row"><label class="consent"><input type="checkbox" id="consent" name="consent" value="yes" required aria-describedby="consent-error privacy-link"><span>Согласен(на) на обработку данных заявки для подбора репетитора и связи со мной</span></label><a class="text-link consent-link" id="privacy-link" href="privacy.html" target="_blank" rel="noopener">Как обрабатываются данные (в новом окне)</a><span class="field-error" id="consent-error"></span></div>
+            <button class="button" id="submit-button" type="submit" disabled>Отправить <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+          </form>
+          <div class="success" id="success" tabindex="-1" hidden><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><h3 id="success-title">Спасибо!</h3></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="Рядом — наверх"><span class="brand-mark" aria-hidden="true"><svg class="icon" viewBox="0 0 32 32"><use href="#i-brand"/></svg></span><span>Рядом</span></a>
+      <a class="telegram-link footer-contact" href="https://t.me/esg1000"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> Telegram @esg1000</a>
+      <a class="text-link" href="privacy.html">Обработка данных</a>
+      <small>© Рядом</small>
+    </div>
+  </footer>
+</body>
+</html>

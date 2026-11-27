@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="600" viewBox="0 0 620 600" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="15" y1="20" x2="604" y2="577" gradientUnits="userSpaceOnUse"><stop stop-color="#f8e9d4"/><stop offset="1" stop-color="#e5bb9c"/></linearGradient>
+    <linearGradient id="light" x1="40" y1="70" x2="235" y2="307" gradientUnits="userSpaceOnUse"><stop stop-color="#fff3d9"/><stop offset="1" stop-color="#f6d4a7"/></linearGradient>
+    <linearGradient id="sweater" x1="438" y1="321" x2="574" y2="530" gradientUnits="userSpaceOnUse"><stop stop-color="#bd6049"/><stop offset="1" stop-color="#8e3e33"/></linearGradient>
+    <linearGradient id="table" x1="288" y1="410" x2="307" y2="610" gradientUnits="userSpaceOnUse"><stop stop-color="#d89e77"/><stop offset="1" stop-color="#b46b4f"/></linearGradient>
+    <pattern id="grain" width="17" height="19" patternUnits="userSpaceOnUse"><path d="M2 3h.4m8 5h.4m-5 7h.4m10-3h.4" stroke="#6c4636" stroke-opacity=".16" stroke-width=".8" stroke-linecap="round"/><path d="M15 16h.5m-7-14h.5m2 15h.5" stroke="#fff9eb" stroke-opacity=".5" stroke-width=".8" stroke-linecap="round"/></pattern>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h620v600H0z"/>
+  <path d="M0 345c148-40 333-53 620-22v126H0Z" fill="#ddad90" opacity=".36"/>
+  <path d="M54 291V144a98 98 0 0 1 196 0v147Z" fill="#bc876b" opacity=".23"/>
+  <path d="M45 282V135a98 98 0 1 1 196 0v147Z" fill="#fdf0dd"/>
+  <path d="M54 274V135a89 89 0 0 1 178 0v139Z" fill="url(#light)"/>
+  <circle cx="103" cy="109" r="24" fill="#fff7df"/>
+  <path d="M54 232c40-21 63-22 92-9 43 20 62-14 86-19v70H54Z" fill="#d5a17c" opacity=".57"/>
+  <path d="M54 247c41-10 59-9 96 3 29 9 49-5 82-12v36H54Z" fill="#b98d73" opacity=".55"/>
+  <path d="M54 165h178M143 49v225" stroke="#fdf0dd" stroke-width="7"/>
+  <path d="M36 279h213v9H36z" fill="#fff2de"/>
+  <path d="m59 290 111 1 198 109-232 22L0 364v-56Z" fill="#ffe9c6" opacity=".32"/>
+  <path d="M315 78h108v112H315z" fill="#a26e55" opacity=".18"/>
+  <rect x="308" y="71" width="108" height="112" rx="4" fill="#b47c60"/>
+  <rect x="314" y="77" width="96" height="100" rx="2" fill="#fff0da"/>
+  <path d="M331 158c22-3 25-29 31-55 4 30 17 48 30 55m-61-19h60m-29-39v62" stroke="#a85f49" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M392 92v17m-8-8h16" stroke="#bb7f45" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M513 67v69m-35-35h70" stroke="#fdf0da" stroke-width="2" stroke-linecap="round" opacity=".63"/>
+  <path d="M533 82h13m-6.5-6.5v13m-35 41h9m-4.5-4.5v9" stroke="#fff5e5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M519 529V414c0-28 20-54 49-54 27 0 49 22 49 49v120" fill="#634339"/><path d="M548 511v-94c0-19 13-35 32-38" stroke="#a67661" stroke-width="3" stroke-linecap="round"/>
+  <path d="M62 412c-7-45 6-94 18-114m-14 79c0-23-11-46-28-61m29 54c10-22 26-29 39-46" stroke="#62715a" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M75 325c-9-11-6-31 10-45 4 20 0 36-10 45Zm-26 13c-16-1-27-14-28-33 17 4 28 14 28 33Zm39 4c0-16 13-29 33-31-6 18-17 30-33 31Zm-30 34c-14-1-26-11-28-27 16 1 27 11 28 27Zm15 1c7-16 23-21 41-17-11 15-24 20-41 17Z" fill="#78846a"/>
+  <path d="M39 396h59l-7 53H47Z" fill="#b86b4e"/><path d="M37 392h63v10H37z" fill="#ce8a66"/>
+  <path d="M0 449 471 406l149 37v157H0Z" fill="url(#table)"/>
+  <path d="M0 494c161 24 316 25 494-18m-383 69c138-5 316-39 509-24M0 582c172-42 386-32 489-24" stroke="#a7654c" stroke-opacity=".37" stroke-width="1.4"/>
+  <ellipse cx="317" cy="505" rx="242" ry="36" fill="#784836" opacity=".13"/>
+  <!-- Ноутбук и преподаватель -->
+  <path d="m115 432-15-131a12 12 0 0 1 11-13l156-14a12 12 0 0 1 13 11l20 133Z" fill="#493e38"/>
+  <path d="m121 421-13-120a5 5 0 0 1 4-5l155-14a5 5 0 0 1 5 5l17 121Z" fill="#f2dccc"/>
+  <path d="m121 421-5-49 164-17 9 53z" fill="#d6b39d"/>
+  <path d="m220 301 43-4 7 53-43 4z" fill="#faf0dc"/>
+  <path d="m230 318 12-1m-5-5 1 12m8 5 13-2m-12 7 13-2" stroke="#af7458" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M145 418c-1-22 6-32 24-36l20-4c22-2 36 7 42 32Z" fill="#74806d"/>
+  <path d="M164 345c-3-11 4-23 16-27 14-6 28-1 33 14 4 10 2 24-3 31l-38 6Z" fill="#674436"/>
+  <path d="m179 364 1 18c3 7 13 7 18-1l-3-18" fill="#b98169"/>
+  <path d="M173 347c5-4 8-10 11-15 4 7 13 11 23 10l1 10c1 12-6 20-15 21-11 1-19-7-20-17-4 0-6-3-6-6s4-5 6-3Z" fill="#d7a184"/>
+  <path d="M183 351h.5m14-1h.5m-10 10c3 2 6 2 9-1" stroke="#684436" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M120 432 300 417l45 23c4 3 1 8-5 9l-191 18a14 14 0 0 1-10-3l-26-24c-3-4 1-7 7-8Z" fill="#8e8173"/>
+  <path d="m133 436 159-14 22 12-165 16Z" fill="#64594f"/>
+  <path d="m165 437 126-12m-135 16 143-13m-136 17 145-14" stroke="#a79686" stroke-width="1.1" stroke-dasharray="7 2"/>
+  <path d="m222 448 46-4 9 5-47 5Z" fill="#aa9a8b"/>
+  <!-- Тетрадь на столе -->
+  <path d="M192 495c44-14 69-15 110-9 18-16 46-22 74-20l52 41c-40-1-70 9-93 27-43-10-83-3-128 8Z" fill="#855745" opacity=".32"/>
+  <path d="M184 486c43-13 80-13 117-5 21-15 49-21 75-19l49 37c-35 1-65 11-89 27-43-10-83-3-130 8Z" fill="#ede0c4"/>
+  <path d="M184 483c43-13 79-12 117-5 21-15 49-21 75-19l49 36c-36 2-66 10-90 27-43-10-83-3-130 7Z" fill="#fff1d8"/>
+  <path d="m301 478 34 44m-132-30c35-9 60-10 94-5m-89 12c32-7 62-9 94-5m-89 12c32-7 60-9 95-5m19-14c15-9 34-14 52-15m-46 22c14-8 33-14 53-16m-48 23c15-8 34-14 56-17" stroke="#d8bfa9" stroke-width="1.2"/>
+  <path d="m222 497 33-5m-28 14 9-1m5-1 7-1m5-1 17-2m76-15 17-5" stroke="#a85f49" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Ученица, рука и карандаш -->
+  <path d="M448 276c-13-27-10-65 14-87 20-18 58-22 79-1 21 19 29 49 18 75-5 11-7 27 3 39 9 11 12 26 4 39-10 16-35 16-48 6-20-16-29-35-34-69Z" fill="#50372e"/>
+  <path d="M474 221c-7 8-11 20-14 31l-12 14c-3 4 1 7 9 8 1 20 9 29 27 28l7 38 40-14-18-50c14-8 14-27 2-30-4-1-7 1-9 4-9-13-20-23-32-29Z" fill="#d79975"/>
+  <path d="M486 298c10-3 18-10 23-19l7 13c-4 10-15 17-25 20Z" fill="#bc775d" opacity=".67"/>
+  <path d="M464 250c4-2 7-1 10 1m-10 5 1 .1m-7 26c4 2 8 2 12 0m40-22c2-4 5-5 8-4" stroke="#683f34" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M448 248c-9-19-4-42 13-57 20-18 52-23 74-8 25 18 29 46 17 70-7 12-10 20-10 29-14-6-21-23-26-35-2-5-6-5-10 3-6-15-26-22-33-37-3 16-15 25-25 35Z" fill="#50372e"/>
+  <path d="M455 229c6-22 31-43 62-36m-36 15c6 12 21 18 32 27m24-29c12 16 10 36 4 54m1 34c4 11 18 20 17 37" stroke="#865942" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="513" cy="271" r="3.5" fill="#f6d9a2"/>
+  <path d="M482 326c13 4 29-2 38-10 32 12 51 29 64 62 15 39 20 90 36 125v31l-146-13c-12-27-24-68-29-103-6-44 3-77 37-92Z" fill="url(#sweater)"/>
+  <path d="M483 326c8 8 25 10 42-6m-32 14c-11 24-16 52-12 76m58-77c24 29 34 66 40 100" stroke="#e19376" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+  <path d="M470 385c9-15 23-17 38-11 18 8 25 26 19 44l-16 54c-4 13-15 21-30 21-37 0-84-13-121-22l7-29 96 10Z" fill="#ad523e"/>
+  <path d="M464 451c5-20 10-39 17-50m27 70c-4 12-14 19-28 19-32 0-71-10-100-17m1-30-7 30m12-29-6 30" stroke="#df8c70" stroke-opacity=".72" stroke-width="2" stroke-linecap="round"/>
+  <path d="M371 445c-11-5-21-15-31-15s-22 9-26 15c-2 4 1 6 5 4l-5 7c-3 5 0 7 4 6l2 4c3 2 7 0 11-2 8-2 13 0 21 3l13 3Z" fill="#d79975"/>
+  <path d="m321 453 11-9m-13 17 10-8" stroke="#a76853" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="m344 423-23 61 6-4 22-55Z" fill="#655a43"/><path d="m321 484 6-4-4-2Z" fill="#e4c18f"/>
+  <path d="M341 448c-3-4-9-1-13 3-3 3 0 5 3 4l9-3" fill="#d79975"/>
+  <!-- Чашка и пар -->
+  <path d="M61 489c14-11 30 0 21 14-5 7-13 8-22 6" stroke="#efe0c6" stroke-width="6"/>
+  <path d="M30 484h40l-4 29c-1 9-31 9-32 0Z" fill="#f7e8cf"/><ellipse cx="50" cy="484" rx="20" ry="5" fill="#fff2dc"/><ellipse cx="50" cy="484" rx="16" ry="3" fill="#926048"/>
+  <path d="M47 472c-7-8 8-13 3-22m10 22c-5-6 5-9 4-15" stroke="#fff3dc" stroke-opacity=".7" stroke-width="1.5" stroke-linecap="round"/>
+  <path fill="url(#grain)" d="M0 0h620v600H0z"/>
+</svg>
